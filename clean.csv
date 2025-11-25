@@ -1,0 +1,15 @@
+week,home_team,away_team,home_score,away_score,passing_leader,passing_yards,passing_summary,rushing_leader,rushing_yards,receiving_leader,receiving_yards,total_points,pass_completions,pass_attempts,pass_yards_per_attempt,points_bin
+10,Denver Broncos,Las Vegas Raiders,10,7,Bo Nix,150.0,"16/28, 150 YDS, 1 TD, 2 INT",J.K. Dobbins,77.0,Tyler Lockett,44.0,17,16,28,5,Low
+10,Indianapolis Colts,Atlanta Falcons,31,25,Daniel Jones,255.0,"19/26, 255 YDS, 1 TD, 1 INT",Jonathan Taylor,244.0,Drake London,104.0,56,19,26,9,High
+10,Chicago Bears,New York Giants,24,20,Jaxson Dart,242.0,"19/29, 242 YDS",D'Andre Swift,80.0,Darius Slayton,89.0,44,19,29,8,High
+10,Miami Dolphins,Buffalo Bills,30,13,Josh Allen,306.0,"28/40, 306 YDS, 2 TD, 1 INT",De'Von Achane,174.0,Jaylen Waddle,84.0,43,28,40,7,High
+10,Minnesota Vikings,Baltimore Ravens,19,27,J.J. Mccarthy,248.0,"20/42, 248 YDS, 1 TD, 2 INT",Derrick Henry,75.0,Jalen Nailor,124.0,46,20,42,5,High
+10,New York Jets,Cleveland Browns,27,20,Dillon Gabriel,167.0,"17/32, 167 YDS, 2 TD",Breece Hall,83.0,Jerry Jeudy,78.0,47,17,32,5,High
+10,Tampa Bay Buccaneers,New England Patriots,23,28,Baker Mayfield,273.0,"28/43, 273 YDS, 3 TD",Treveyon Henderson,147.0,Emeka Egbuka,115.0,51,28,43,6,High
+10,Carolina Panthers,New Orleans Saints,7,17,Tyler Shough,282.0,"19/27, 282 YDS, 2 TD",Alvin Kamara,83.0,Chris Olave,104.0,24,19,27,10,Medium
+10,Houston Texans,Jacksonville Jaguars,36,29,Davis Mills,292.0,"27/45, 292 YDS, 2 TD, 1 INT",Woody Marks,63.0,Nico Collins,136.0,65,27,45,6,Very High
+10,Seattle Seahawks,Arizona Cardinals,44,22,Jacoby Brissett,258.0,"22/44, 258 YDS, 2 TD",Zach Charbonnet,83.0,Trey Mcbride,127.0,66,22,44,5,Very High
+10,San Francisco 49ers,Los Angeles Rams,26,42,Mac Jones,319.0,"33/39, 319 YDS, 3 TD, 1 INT",Kyren Williams,73.0,George Kittle,84.0,68,33,39,8,Very High
+10,Washington Commanders,Detroit Lions,22,44,Jared Goff,320.0,"25/33, 320 YDS, 3 TD",Jahmyr Gibbs,142.0,Jameson Williams,119.0,66,25,33,9,Very High
+10,Los Angeles Chargers,Pittsburgh Steelers,25,10,Justin Herbert,220.0,"20/33, 220 YDS, 1 TD",Kimani Vidal,95.0,Ladd Mcconkey,107.0,35,20,33,6,Medium
+10,Green Bay Packers,Philadelphia Eagles,7,10,Jalen Hurts,183.0,"15/26, 183 YDS, 1 TD",Josh Jacobs,74.0,Devonta Smith,69.0,17,15,26,7,Low
